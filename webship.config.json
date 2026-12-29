@@ -1,0 +1,22 @@
+{
+  "name": "webship-cli",
+  "outputDir": "examples/demo-site",
+  "buildCommand": "",
+  "entryFile": "index.html",
+  "spa": false,
+  "checks": {
+    "maxFileSizeMb": 5,
+    "maxTotalSizeMb": 50,
+    "checkBrokenLinks": true,
+    "blockSensitiveFiles": true
+  },
+  "defaultEnv": "production",
+  "environments": {
+    "production": {
+      "target": "local",
+      "destDir": "./.deploy-preview",
+      "atomic": true,
+      "keepReleases": 5
+    }
+  }
+}

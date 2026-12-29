@@ -1,0 +1,28 @@
+{
+  "name": "webship-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI tool to validate, preview, deploy, and rollback websites across local folders, SSH/VPS, Git branches (GitHub Pages), and Netlify.",
+  "type": "module",
+  "main": "./src/cli.js",
+  "bin": {
+    "webship": "./bin/webship.js"
+  },
+  "scripts": {
+    "start": "node ./bin/webship.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "deploy",
+    "cli",
+    "website",
+    "static-site",
+    "github-pages",
+    "ssh",
+    "netlify",
+    "nodejs"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
